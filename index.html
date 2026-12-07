@@ -1,0 +1,295 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Mau 💗</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<div class="night-sky"></div>
+<div id="magicLayer"></div>
+
+<!-- OPENING BIRTHDAY WISH -->
+<!-- OPENING BIRTHDAY WISH -->
+<section class="page active" id="page1">
+    <div class="card birthday-card">
+
+        <p class="eyebrow">✨ A SPECIAL DAY FOR SOMEONE SPECIAL ✨</p>
+
+        <div class="big-emoji">🌙💗</div>
+
+        <p class="eyebrow">TODAY IS ALL ABOUT YOU</p>
+
+        <h1>HAPPY BIRTHDAY</h1>
+
+        <h1 class="my-man">MY MANNN! ❤️</h1>
+
+        <h2>MY MAUUUU 🎀</h2>
+
+        <p>My favourite boy, my biggest happiness! 🥹</p>
+
+        <p>Today is your day, so smile a little extra!</p>
+
+        <div class="decoration">💗 ✨ 🎀 ✨ 💗</div>
+
+        <button onclick="beginSurprise()">
+            READY FOR YOUR GIFTTT, MAUUU? 🎁💗
+        </button>
+
+    </div>
+</section>
+
+<!-- YES / NO -->
+<section class="page" id="page2">
+  <div class="card">
+    <p class="eyebrow">A LITTLE SURPRISE FOR YOU</p>
+    <img class="main-gif" src="assets/gifs/Cat Love Sticker.gif" alt="Cute cat">
+    <h1>PLEASEEEE ACCEPT THE GIFT!</h1>
+    <h2>Will you accept it, Mau? 🎀</h2>
+    <div class="buttons">
+      <button onclick="acceptGift()">YES 💗</button>
+      <button class="no-button" onclick="showHowDare()" onmouseenter="moveNoButton()" ontouchstart="moveNoButton()">NO 🙄</button>
+    </div>
+  </div>
+</section>
+
+<!-- HOW DARE -->
+<section class="page" id="page3">
+  <div class="card">
+    <img class="main-gif" src="assets/gifs/Heart Love GIF by Bichi Mao.gif" alt="Cute heart">
+    <h1>HOW DARE YOU!! 😾</h1>
+    <h2>You can't say NO to my gift!</h2>
+    <button onclick="acceptGift()">TRY AGAIN 💗</button>
+    <button class="back-button" onclick="goTo(2)">BACK</button>
+  </div>
+</section>
+
+<!-- WAIT -->
+<section class="page" id="page4">
+  <div class="card">
+    <p class="eyebrow">PREPARING YOUR MAGIC ✨</p>
+    <div class="loading-animation">💗</div>
+    <h1>WAIT WAIT...</h1>
+    <p>Your surprises are getting ready, Mau!</p>
+    <div class="loading-dots">✦ ✧ ✦ ✧ ✦</div>
+  </div>
+</section>
+
+<!-- CHOICE MENU -->
+<section class="page" id="page5">
+  <div class="card">
+    <p class="eyebrow">YOUR LITTLE WORLD OF MAGIC</p>
+    <h1>Choose Your Magic, Mau ✨</h1>
+    <p>Which surprise should we open first?</p>
+    <div class="choice-grid">
+      <button onclick="goTo(6)">💌<br>Love Quotes</button>
+      <button onclick="goTo(7)">🪄<br>Magic Box</button>
+      <button onclick="goTo(8)">🔐<br>Secret Unlock</button>
+    </div>
+    <button class="back-button" onclick="goTo(2)">BACK</button>
+  </div>
+</section>
+
+<!-- LOVE QUOTES -->
+<section class="page" id="page6">
+  <div class="card">
+    <p class="eyebrow">LITTLE WORDS FROM MY HEART 💗</p>
+    <div class="surprise-icon">💌</div>
+    <h1>For My Mau</h1>
+    <div class="quote-box" id="quoteText">
+      "You make my ordinary days feel magical."
+    </div>
+    <button onclick="nextQuote()">ANOTHER LITTLE NOTE 💕</button>
+    <button onclick="goTo(5)" class="back-button">BACK TO CHOICES</button>
+  </div>
+</section>
+
+
+<!-- MAGIC BOX -->
+<section class="page" id="page7">
+  <div class="card">
+    <p class="eyebrow">A LITTLE MAGIC IS WAITING</p>
+    <h1>Magic Box 🪄</h1>
+    <p>Something special is waiting for my Mauuu! ❤️</p>
+
+    <div class="magic-box"
+         onclick="
+           document.getElementById('magicLetter').style.display='block';
+           document.getElementById('magicMessage').textContent='A little letter written with all my love, Mauuu! ❤️';
+           document.getElementById('magicLetter').scrollIntoView({behavior:'smooth'});
+         ">
+      🎁
+    </div>
+
+    <p id="magicMessage">Tap the box to discover your magic!</p>
+
+    <button onclick="
+      document.getElementById('magicLetter').style.display='block';
+      document.getElementById('magicMessage').textContent='A little letter written with all my love, Mauuu! ❤️';
+      document.getElementById('magicLetter').scrollIntoView({behavior:'smooth'});
+    ">OPEN YOUR SPECIAL GIFT 💌</button>
+
+    <div id="magicLetter" style="display:none; text-align:left; margin-top:25px;">
+
+      <div class="letter-content" style="display:block; padding:22px; border-radius:18px; background:rgba(255,225,245,0.10);">
+
+        <h2>Dear My Mauuu ❤️</h2>
+
+        <p>Happiest Birthday to my favourite human, my handsome boy, MY MANNN! 🥹❤️</p>
+
+        <p>Mau, saglyat aadhi tula khup khup happy birthday! Aajcha divas tujhya sarkhach special ani beautiful jaava, hi majhi manapasun wish aahe.</p>
+
+        <p>Honestly, mala kadhi kadhi samajatch nahi ki tu majhyasathi kiti special ahes ani te words madhye kasa explain karu. Tu majhya life madhye ahes na, hi majhyasathi khup mothi goshta aahe. Tujhyasobat aslele chhote-chhote moments, aaplya silly conversations, tujhya sobat che bhandna, ekmekanna chidavna... saglach majhyasathi khup precious aahe.</p>
+
+        <p>I don't know if you realise this, but you make my ordinary days feel special. Tujha ek message, tujha ek smile, tujha thodasa attention suddha majha mood changla karu shakta. Sometimes tu mala khup irritate kartos, pan tari suddha tujhya shivay rahavasa vatat nahi. 😂❤️</p>
+
+        <p>And Mau, THANK YOU SO MUCH! Thank you for coming into my life. Thank you for making me smile when I don't even feel like smiling. Thank you for listening to my nonsense, tolerating my pagalpan, handling my mood swings and being patient with me. Thank you for every little effort, every conversation, every laugh, every memory and every moment you've given me.</p>
+
+        <p>Thank you for being there, thank you for being YOU, and thank you for making me feel that even the smallest moments can become beautiful memories. Kadhachit mi pratyek veli express nahi karu shakat, pan mi tujhya pratyek chhota effort chi khup kadar karte. Tujhyasathi kelelya pratyek goshtibaddal ani tu majhya life madhye ahes tyabaddal mi kharach grateful aahe.</p>
+
+        <p>On your birthday, I just want to wish you all the happiness in this world. Tujhi pratyek dream complete vhavi, tu je kahi achieve karaycha vichar kartoy te sagla tula milava. Life madhye kiti hi difficulties alya tari tu strong rahava, never stop believing in yourself, and always keep that beautiful smile on your face.</p>
+
+        <p>Mala mahit aahe ki mi perfect nahi. Kadhitari childish behave karte kadhi khup bolte, kadhi ugach chidte, pan majhya feelings tujhya sathi nehmi genuine astat Tu nehmi asaach hasat raha, khush raha ani swatahvar vishwas thev. Tula ayushyat je kahi hava aahe te sagla milava, hi majhi manapasun prarthana aahe.</p>
+
+        <h2>One more thing, Mau... 🥹❤️</h2>
+
+        <p>Mala nahi mahit ki pudhchya year la mi kuthe asen, kashi asen kiwa aapla pudhe kay asel... but I really want this year to stay in your heart forever.</p>
+
+        <p>Aajcha ha birthday, mi tujhya sathi kelelela ha chhota surprise ani tyat lapavlela majha khup sara prem tu nehmi lakshat thevava. Kadhitari future madhye he chhota letter vachlas na, tar tujhya chehryavar ek cute smile aali pahije.</p>
+
+        <p>Mi khup vichar karun, khup premane he sagla banavla aahe. Tula surprise dyaycha hota, tula special feel karun dyaycha hota, karan tu majhyasathi kharach khup special ahes.</p>
+
+        <p>Tula kadachit asa vatat nasel, pan gelya kahi divsanpasun mi tuzhyakade thodasa kami laksh dila, tyabaddal I'm really sorryyy. Mala mahit aahe ki kadhi kadhi mi majhya goshtinmadhye busy hote, pan that doesn't mean tu majhyasathi less important ahes. Ata mala majhi responsibility samajli aahe, and I'll genuinely try to give you the time, attention and care you deserve. ❤️</p>
+
+        <p>I hope this little surprise becomes a memory you'll cherish forever.</p>
+
+        <p>Mala fakt evdhach hava aahe ki ha year tujhya ayushyatli ek khup sundar memory banun rahava. 🥹❤️</p>
+
+        <p>Thank you once again, my Mauuu. Thank you for being such a beautiful part of my life. I wish I could wrap all my love into one gift and give it to you today. But since I can't, I made this little world just for you. 🎀</p>
+
+        <h2>HAPPY BIRTHDAY ONCE AGAIN, MY MANNN!</h2>
+        <h2>I LOVE YOU SO MUCHHH! ❤️</h2>
+        <h2>Forever your Bokyaa, ❤️</h2>
+
+
+
+      </div>
+    </div>
+
+    <button onclick="goTo(5)" class="back-button">BACK TO CHOICES</button>
+  </div>
+</section>
+
+
+<!-- PASSWORD -->
+<section class="page" id="page8">
+  <div class="card">
+    <p class="eyebrow">ONLY YOU CAN UNLOCK THIS 🔐</p>
+    <div class="surprise-icon">🔐</div>
+    <h1>Secret Surprise</h1>
+    <p>Enter our special secret number, Mau!</p>
+    <input id="secretPassword" type="password" inputmode="numeric" maxlength="4" placeholder="Enter 4-digit password">
+    <button onclick="checkPassword()">UNLOCK 💗</button>
+    <p id="passwordMessage"></p>
+    <button onclick="goTo(5)" class="back-button">BACK TO CHOICES</button>
+  </div>
+</section>
+
+<!-- PASSWORD SUCCESS -->
+<section class="page" id="page9">
+  <div class="card">
+    <div class="surprise-icon">💖</div>
+    <h1>You Unlocked It!</h1>
+    <p>Of course, you know our little secret! 🥹</p>
+    <p>Tu majha favourite person ahes, Mau!</p>
+    <button onclick="goTo(10)">CONTINUE TO YOUR GIFT 🎁</button>
+    <button onclick="goTo(5)" class="back-button">BACK TO CHOICES</button>
+  </div>
+</section>
+
+<!-- GIFT -->
+<section class="page" id="page10">
+  <div class="card">
+    <p class="eyebrow">MADE WITH LOTS OF LOVE</p>
+    <h1>A Little Gift For You</h1>
+    <p>Something special is waiting inside!</p>
+    <div class="big-gift" onclick="openGift()">
+      <span>🎁</span>
+      <p>Tap to open your gift</p>
+    </div>
+    <button class="back-button" onclick="goTo(5)">BACK TO CHOICES</button>
+  </div>
+</section>
+
+<!-- LOVE LETTER -->
+<section class="page" id="page11">
+  <div class="card">
+    <p class="eyebrow">A SECRET MESSAGE FOR YOU 💌</p>
+    <h1>Just For You...</h1>
+    <div class="envelope" onclick="openLetter()">
+      <div class="envelope-icon">💌</div>
+      <p>Tap this letter, Mau ♡</p>
+    </div>
+
+    <div class="letter-content" id="letterContent">
+      <h2>Dear Mau, ❤️</h2>
+      <p>Happy Birthday, my favourite person! 🥹</p>
+      <p>Tu majhya life madhla khup special person ahes. Tujhyasobat aslele chhote-chhote moments suddha majhyasathi khup precious aahet.</p>
+      <p>I wish tujhi sagli dreams complete vhavit, tu nehmi happy rahava ani tujhya face var asach cute smile rahava.</p>
+      <p>Thank you for being YOU. I am so lucky to have you. 💗</p>
+      <p>I love you so much, Mau! 🎀</p>
+      <p class="letter-signature">Forever yours,<br>Your favourite pagal girl ♡</p>
+      <button onclick="showBirthday()">OPEN FINAL SURPRISE ✨</button>
+    </div>
+    <button class="back-button" onclick="goTo(10)">BACK</button>
+  </div>
+</section>
+
+<!-- CANDLE -->
+<section class="page" id="page12">
+  <div class="card birthday-card">
+    <div id="candleScene">
+      <p class="eyebrow">MAKE A WISH, MAU 🌙</p>
+      <img class="birthday-cat"
+           src="assets/gifs/Cats Blowing Out GIF by Kitty Is Not A Cat.gif"
+           alt="Cat blowing birthday candle">
+      <p>Make a wish... 💗</p>
+    </div>
+
+    <div id="birthdayReveal">
+      <p class="eyebrow">TODAY IS ALL ABOUT YOU ✨</p>
+      <h1 class="birthday-heading">HAPPY BIRTHDAY!!!</h1>
+      <h2 class="mau-heading">MAUUUU ❤️</h2>
+      <p>You deserve all the happiness in this world! 🥹</p>
+      <div class="decoration">🎂 💗 🎀 🦋 🌸 ✨</div>
+      <button onclick="goTo(13)">ONE LAST SURPRISE 💝</button>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section class="page" id="page13">
+  <div class="card">
+    <img class="main-gif" src="assets/gifs/Cute Animated I Love You GIF.gif" alt="Love">
+    <p class="eyebrow">ONE LAST THING...</p>
+    <h1>You're My Favourite!</h1>
+    <h2>Keep smiling, Mau ❤️</h2>
+    <p>No matter how many birthdays come and go, you will always be my special person.</p>
+    <div class="decoration">💗 🌸 🦋 🎀 💗</div>
+    <p class="signature">Made with endless love ♡</p>
+    <button onclick="restartWebsite()">WATCH AGAIN ↻</button>
+  </div>
+</section>
+
+<audio id="birthdaySong" preload="auto">
+    <source src="assets/tum-ho.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicButton" class="music-button" onclick="toggleMusic()">🎵 PLAY MUSIC</button>
+<script src="script.js"></script>
+</body>
+</html>
